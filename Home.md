@@ -19,8 +19,6 @@ Esta aplicación está dirigida a cualquier persona que necesite una forma acces
 *   **Accesibilidad:** Mejoras continuas para asegurar la usabilidad con teclado y tecnologías de asistencia.
 *   **Gratuito y de Código Abierto:** ¡Úsalo y adáptalo libremente!
 
-# ... (Inicio de la página Home.md) ...
-
 ## Navegación de la Wiki
 
 Aquí encontrarás toda la información para sacar el máximo provecho al Editor de CV Dinámico:
