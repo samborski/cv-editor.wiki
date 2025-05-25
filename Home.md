@@ -19,13 +19,22 @@ Esta aplicación está dirigida a cualquier persona que necesite una forma acces
 *   **Accesibilidad:** Mejoras continuas para asegurar la usabilidad con teclado y tecnologías de asistencia.
 *   **Gratuito y de Código Abierto:** ¡Úsalo y adáptalo libremente!
 
+# ... (Inicio de la página Home.md) ...
+
 ## Navegación de la Wiki
 
-*   [[Guía de Inicio Rápido]]
-*   [[Editando tu Currículum]]
-*   [[Herramientas y Funciones]]
-*   [[Detalles Técnicos]]
-*   [[Solución de Problemas (FAQ)]]
-*   [[Contribuir]]
+Aquí encontrarás toda la información para sacar el máximo provecho al Editor de CV Dinámico:
+
+*   **Para Empezar:**
+    *   [[Guía de Inicio Rápido]] - Aprende lo básico para comenzar.
+*   **Uso de la Aplicación:**
+    *   [[Editando tu Currículum]] - Detalles sobre cómo modificar cada sección.
+    *   [[Herramientas y Funciones]] - Descubre todas las herramientas disponibles.
+*   **Soporte y Comunidad:**
+    *   [[Apoyar el Proyecto]] - ¡Descubre cómo puedes ayudar a que este proyecto siga creciendo! ❤️
+    *   [[Solución de Problemas (FAQ)]] - Respuestas a preguntas comunes.
+    *   [[Contribuir]] - ¿Interesado en colaborar? ¡Entérate cómo!
+*   **Para Desarrolladores:**
+    *   [[Detalles Técnicos]] - Información sobre la tecnología y estructura del proyecto.
 
 ---
